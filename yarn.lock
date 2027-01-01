@@ -265,10 +265,10 @@
   resolved "https://registry.yarnpkg.com/@sindresorhus/merge-streams/-/merge-streams-2.3.0.tgz#719df7fb41766bc143369eaa0dd56d8dc87c9958"
   integrity sha512-LtoMMhxAlorcGhmFYI+LhPgbPZCkgP6ra1YL604EeF6U98pLlQ3iWIGMdWSC+vWmPBWBNgmDBAhnAobLROJmwg==
 
-"@tsconfig/node24@^24.0.6":
-  version "24.0.6"
-  resolved "https://registry.yarnpkg.com/@tsconfig/node24/-/node24-24.0.6.tgz#b68a561876df9bfabdeb9474855bcd80d8c9a226"
-  integrity sha512-/SK4JuydRQLGSCq7+hbiQ8fdAVR4Suv5EcBvkIAG3zo3GbXQvGoSclz4olL12Ar4OpH8gwGYJ67P4wwQqBRxKw==
+"@tsconfig/node26@^26.0.0":
+  version "26.0.2"
+  resolved "https://registry.yarnpkg.com/@tsconfig/node26/-/node26-26.0.2.tgz#cd97b507c5fcf751a3ee39253d78d2e915cfccd3"
+  integrity sha512-RIBSoNGQxUQ8r4hSrEzS6TrUneoKaCuX6BjL4zF3wqttGq2w06zCea4d8P1gRvM/HZyDT1FQJ8trZSyy/63oMg==
 
 "@tsconfig/strictest@^2.0.9":
   version "2.0.9"
