@@ -24,7 +24,7 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@tsconfig/node24": "^24.0.6",
+    "@tsconfig/node26": "^26.0.0",
     "@tsconfig/strictest": "^2.0.9",
     "@types/lodash": "^4.17.28",
     "@types/node": "^24.19.5",
