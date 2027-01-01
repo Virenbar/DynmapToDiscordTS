@@ -16,22 +16,22 @@
     "start:dev": "yarn build && node build/index.js"
   },
   "dependencies": {
-    "discord.js": "^14.27.0",
-    "dotenv": "^18.0.5",
+    "discord.js": "^14.29.0",
+    "dotenv": "^18.0.10",
     "lodash": "^4.18.1",
     "log4js": "^6.9.1",
     "minecraft-server-util": "^5.4.4"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@tsconfig/node24": "^24.0.5",
-    "@tsconfig/strictest": "^2.0.8",
-    "@types/lodash": "^4.17.25",
-    "@types/node": "^24.19.0",
+    "@tsconfig/node24": "^24.0.6",
+    "@tsconfig/strictest": "^2.0.9",
+    "@types/lodash": "^4.17.28",
+    "@types/node": "^24.19.5",
     "del-cli": "^7.0.0",
-    "eslint": "^10.11.0",
+    "eslint": "^10.17.0",
     "typescript": "^5.9.3",
-    "typescript-eslint": "^8.71.0"
+    "typescript-eslint": "^8.79.0"
   },
   "engines": {
     "node": ">=18"
